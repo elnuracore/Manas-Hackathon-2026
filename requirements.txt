@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+aiosqlite
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+anthropic
+numpy
+python-dotenv
+email-validator
